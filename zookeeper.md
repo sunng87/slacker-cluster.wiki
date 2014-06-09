@@ -6,7 +6,7 @@ Also, clients watches certain znodes to monitor if a server goes online or offli
 
 ## Znode structure
 
-The structure below is created by slacker clustered server (v0.7). Italic text will be replaced with your cluster information.
+The structure below is created by slacker clustered server (v0.12). Italic text will be replaced with your cluster information.
 
 * slacker
   * cluster
